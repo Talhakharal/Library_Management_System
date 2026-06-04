@@ -1,7 +1,10 @@
 <?php
-require_once 'includes/db.php';
-
-// Destroy session and redirect to login
+/**
+ * Library Management System - Logout
+ * Destroys session and redirects to login page
+ */
+session_start();
+session_unset();
 session_destroy();
 header("Location: login.php");
 exit();
